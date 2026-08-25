@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mubashir Yaqoob - Software Engineer & AI Builder</title>
+
+    <!-- Meta tags for SEO & Link sharing -->
+    <meta name="description"
+        content="Portfolio of Mubashir Yaqoob, a CS student passionate about building intelligent software and practical AI solutions.">
+    <meta name="keywords"
+        content="Mubashir Yaqoob,Fast Student, Software Engineer, AI, Portfolio, Web Developer, Full Stack, Pakistan">
+    <meta name="author" content="Mubashir Yaqoob">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Mubashir Yaqoob<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <div class="mobile-menu-btn">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="hero-container container">
+                <div class="hero-content reveal">
+                    <p class="greeting">Hello, I'm</p>
+                    <h1 class="name">Mubashir Yaqoob</h1>
+                    <h2 class="title">CS Student <span class="highlight">& AI Enthusiast</span></h2>
+                    <p class="tagline">"I build intelligent software and practical AI solutions."</p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-visual reveal reveal-right">
+                    <div class="hero-image-container">
+                        <img src="image1.png" alt="Mubashir Yaqoob" class="hero-profile-img">
+                        <div class="hero-image-backdrop"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container relative">
+                <h2 class="section-title reveal">About Me</h2>
+                <div class="about-content grid-2-col">
+                    <div class="about-text reveal">
+                        <p>I am a Computer Science student currently studying at <strong>FAST University</strong>. I am
+                            passionate about building real-world software and AI-powered applications.</p>
+                        <p>My journey in the tech world revolves around turning complex ideas into practical, scalable
+                            products that solve actual problems. While I have a strong foundation in core computer
+                            science concepts, I specialize in building full-stack solutions and integrating modern AI
+                            technologies.</p>
+                        <p>My goal is to transition from academic concepts to professional excellence, making an impact
+                            as a software engineer who understands both the code and the business logic.</p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <span class="stat-num">4+</span>
+                                <span class="stat-desc">Major Projects</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-num">100%</span>
+                                <span class="stat-desc">Commitment</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image-container reveal reveal-right">
+                        <img src="mub.jpg" alt="Mubashir Yaqoob" class="about-profile-img">
+                        <!-- Provide a stylish frame for the picture later -->
+                        <div class="image-backdrop"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section bg-alt">
+            <div class="container relative">
+                <h2 class="section-title reveal">My Skills</h2>
+                <p class="section-subtitle reveal">Technologies and tools I work with.</p>
+
+                <div class="skills-grid reveal">
+                    <!-- Core Engineering (Pro) -->
+                    <div class="skill-category" style="grid-column: span 2;">
+                        <div class="skill-category-header">
+                            <i class="fa-solid fa-layer-group"></i>
+                            <h3>Core Engineering</h3>
+                        </div>
+                        <ul class="skill-list" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem;">
+                            <li>
+                                <div style="display: flex; justify-content: space-between; margin-bottom: 0.3rem;">
+                                    <span class="skill-name">Next.js</span>
+                                    <span class="skill-level-text" style="font-size: 0.85rem; font-weight: 600; color: var(--accent-color);">Pro</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 95%;"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <div style="display: flex; justify-content: space-between; margin-bottom: 0.3rem;">
+                                    <span class="skill-name">React</span>
+                                    <span class="skill-level-text" style="font-size: 0.85rem; font-weight: 600; color: var(--accent-color);">Pro</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 92%;"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <div style="display: flex; justify-content: space-between; margin-bottom: 0.3rem;">
+                                    <span class="skill-name">Full Stack Web Development</span>
+                                    <span class="skill-level-text" style="font-size: 0.85rem; font-weight: 600; color: var(--accent-color);">Pro</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 90%;"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <div style="display: flex; justify-content: space-between; margin-bottom: 0.3rem;">
+                                    <span class="skill-name">Database Design</span>
+                                    <span class="skill-level-text" style="font-size: 0.85rem; font-weight: 600; color: var(--accent-color);">Pro</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 88%;"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <div style="display: flex; justify-content: space-between; margin-bottom: 0.3rem;">
+                                    <span class="skill-name">E-Commerce Development</span>
+                                    <span class="skill-level-text" style="font-size: 0.85rem; font-weight: 600; color: var(--accent-color);">Pro</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 90%;"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <div style="display: flex; justify-content: space-between; margin-bottom: 0.3rem;">
+                                    <span class="skill-name">API Integration</span>
+                                    <span class="skill-level-text" style="font-size: 0.85rem; font-weight: 600; color: var(--accent-color);">Pro</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 92%;"></div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Tech Stack & Tools -->
+                    <div class="skill-category">
+                        <div class="skill-category-header">
+                            <i class="fa-solid fa-code"></i>
+                            <h3>Technologies & Tools</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag"><i class="fa-solid fa-database"></i> SQL</span>
+                            <span class="skill-tag"><i class="fa-solid fa-robot"></i> AI Integration</span>
+                            <span class="skill-tag"><i class="fa-regular fa-comment-dots"></i> Chatbot Integration</span>
+                            <span class="skill-tag"><i class="fa-brands fa-python"></i> Python</span>
+                            <span class="skill-tag"><i class="fa-solid fa-server"></i> PHP & MySQL</span>
+                            <span class="skill-tag"><i class="fa-brands fa-git-alt"></i> Git & GitHub</span>
+                            <span class="skill-tag"><i class="fa-brands fa-html5"></i> HTML / CSS / JS</span>
+                            <span class="skill-tag"><i class="fa-solid fa-link"></i> LangChain / RAG</span>
+                        </div>
+                    </div>
+
+                    <!-- CS Fundamentals -->
+                    <div class="skill-category">
+                        <div class="skill-category-header">
+                            <i class="fa-solid fa-brain"></i>
+                            <h3>CS Fundamentals</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">OOP</span>
+                            <span class="skill-tag">Data Structures</span>
+                            <span class="skill-tag">Algorithms</span>
+                            <span class="skill-tag">Problem Solving</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container relative">
+                <h2 class="section-title reveal">Featured Projects</h2>
+                <p class="section-subtitle reveal">Academic and practical solutions I've built.</p>
+
+                <div class="projects-grid">
+
+                    <!-- Project 1: Alhuda Fabric Store -->
+                    <div class="project-card reveal">
+                        <div class="project-img-wrapper">
+                            <div class="project-icon-placeholder web-bg">
+                                <i class="fa-solid fa-bag-shopping"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-badge">E-Commerce / Web</div>
+                            <h3 class="project-title">Alhuda Fabric Store</h3>
+                            <p class="project-desc">A premium e-commerce platform offering a wide range of fabrics, unstitched collections, and seamless online shopping experiences.</p>
+                            <div class="project-tech">
+                                <span>E-Commerce</span>
+                                <span>Web Technologies</span>
+                                <span>UI/UX Design</span>
+                            </div>
+                            <a href="https://www.alhudafabrics.com/" target="_blank" class="project-link">Visit Store <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Khizar Fabric Store -->
+                    <div class="project-card reveal" style="transition-delay: 100ms;">
+                        <div class="project-img-wrapper">
+                            <div class="project-icon-placeholder web-bg">
+                                <i class="fa-solid fa-store"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-badge">E-Commerce / Web</div>
+                            <h3 class="project-title">Khizar Fabric Store</h3>
+                            <p class="project-desc">A specialized digital storefront showcasing premium gents and ladies clothing materials with smooth checkout and navigation.</p>
+                            <div class="project-tech">
+                                <span>Web Development</span>
+                                <span>Online Storefront</span>
+                                <span>Responsive Layout</span>
+                            </div>
+                            <a href="https://www.khizarfabricstore.store/" target="_blank" class="project-link">Visit Store <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Home Repair Manual -->
+                    <div class="project-card reveal" style="transition-delay: 200ms;">
+                        <div class="project-img-wrapper">
+                            <div class="project-icon-placeholder ai-bg">
+                                <i class="fa-solid fa-screwdriver-wrench"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-badge">Resource / Blog</div>
+                            <h3 class="project-title">Home Repair Manual</h3>
+                            <p class="project-desc">An online knowledge hub providing detailed step-by-step DIY home maintenance guides, tips, and repair checklists.</p>
+                            <div class="project-tech">
+                                <span>Content Platform</span>
+                                <span>SEO Optimization</span>
+                                <span>Web Design</span>
+                            </div>
+                            <a href="https://www.homerepairmanual.com/" target="_blank" class="project-link">Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience section bg-alt">
+            <div class="container relative">
+                <h2 class="section-title reveal">Experience</h2>
+
+                <div class="timeline reveal">
+                    <!-- Project 1: Alhuda Fabric Store -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2026</div>
+                        <div class="timeline-content">
+                            <h3>Lead Full Stack Developer</h3>
+                            <h4>Alhuda Fabric Store (<a href="https://www.alhudafabrics.com/" target="_blank">alhudafabrics.com</a>)</h4>
+                            <p>Designed and built a premium e-commerce platform for unstitched fabric collections. Developed responsive user interfaces, checkout journeys, and catalog management using React & Next.js.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Khizar Fabric Store -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2025 - 2026</div>
+                        <div class="timeline-content">
+                            <h3>Full Stack Web Developer</h3>
+                            <h4>Khizar Fabric Store (<a href="https://www.khizarfabricstore.store/" target="_blank">khizarfabricstore.store</a>)</h4>
+                            <p>Developed a high-converting digital storefront showcasing gents clothing materials. Integrated payment processing, smooth navigation flows, and database management systems.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Home Repair Manual -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2025</div>
+                        <div class="timeline-content">
+                            <h3>Web Architect & Content Developer</h3>
+                            <h4>Home Repair Manual (<a href="https://www.homerepairmanual.com/" target="_blank">homerepairmanual.com</a>)</h4>
+                            <p>Engineered an online DIY knowledge portal. Optimized the website for high speed, structured SEO hierarchies, and a fully fluid, mobile-first design layout.</p>
+                        </div>
+                    </div>
+
+                    <!-- Professional Background: Student -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Academic</div>
+                        <div class="timeline-content">
+                            <h3>Computer Science Student</h3>
+                            <h4>FAST University</h4>
+                            <p>Completed academic and core CS courses in Algorithms, Databases, and AI, applying theoretical principles to launch professional-grade production websites.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container relative">
+                <h2 class="section-title reveal">Get In Touch</h2>
+                <p class="section-subtitle reveal">I am currently looking for freelance opportunities and part time
+                    roles.</p>
+
+                <div class="contact-wrapper reveal">
+                    <div class="contact-cards">
+                        <a href="mailto:mbashiry697@gmail.com" class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fa-regular fa-envelope"></i>
+                            </div>
+                            <h3>Email Me</h3>
+                            <p>mbashiry697@gmail.com</p>
+                        </a>
+
+                        <a href="tel:03230290247" class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <h3>Call Me</h3>
+                            <p>0323-0290247</p>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/mubashir-yaqoob-5b29bb294/" target="_blank"
+                            class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </div>
+                            <h3>LinkedIn</h3>
+                            <p>Connect and network</p>
+                        </a>
+                    </div>
+
+                    <div class="resume-wrapper">
+                        <p class="resume-text">Want to see my full professional background?</p>
+                        <a href="CV.pdf" class="btn btn-primary btn-large" download>
+                            <i class="fa-solid fa-file-arrow-down"></i> Download Resume
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">Mubashir<span>.</span></a>
+                <p>Building intelligent software and real-world solutions.</p>
+            </div>
+            <div class="footer-socials">
+                <a href="https://github.com/MubashirYaqoob" aria-label="Github" target="_blank"><i
+                        class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/mubashir-yaqoob-5b29bb294/" aria-label="LinkedIn"
+                    target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Mubashir Yaqoob. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
